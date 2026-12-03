@@ -186,3 +186,73 @@ body {
     color: white;
     background-color: #E95D0F;
 }
+
+/* Performance metrics */
+
+.performance {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.performance p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Top three scores */
+
+.leaderboard {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #ededed;
+    border-radius: 10px;
+}
+
+.leaderboard h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+#scores p {
+    margin: 8px 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Difficulty buttons */
+
+.difficulty-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.difficulty-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0D1B2E;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.difficulty-buttons button:hover,
+.difficulty-buttons button.active {
+    background-color: #429890;
+}
+
+/* Border color changes */
+
+.test-wrapper {
+    transition: border-color 0.2s ease;
+}
+
+/* Textarea after the test is done */
+
+.test-wrapper textarea:disabled {
+    background-color: #ededed;
+    cursor: not-allowed;
+}
